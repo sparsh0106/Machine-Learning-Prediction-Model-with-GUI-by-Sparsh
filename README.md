@@ -16,3 +16,9 @@ Python's Tkinter package is also required; it is included with many standard Pyt
 ## How the displayed score should be read
 
 The GUI displays an (R^2) score calculated on the training subset. It is a training-fit diagnostic, not test-set accuracy and not evidence that the next value will be predicted reliably. The project is an educational demonstration of a simple regression workflow.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
